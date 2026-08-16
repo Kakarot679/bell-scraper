@@ -1,0 +1,57 @@
+[
+  {
+    "partner": "bell",
+    "source_type": "listing",
+    "product_name": "Samsung Galaxy Z Fold8 Ultra",
+    "brand": "Samsung",
+    "listing_url": "https://www.bell.ca/Mobility/Smartphones_and_mobile_internet_devices",
+    "pdp_url": "https://www.bell.ca/Mobility/Products/Samsung-Galaxy-Z-Fold8-Ultra",
+    "listing_monthly_price": 52.73,
+    "availability_hint": "available",
+    "errors": []
+  },
+  {
+    "partner": "bell",
+    "source_type": "listing",
+    "product_name": "Samsung Galaxy Z Fold8",
+    "brand": "Samsung",
+    "listing_url": "https://www.bell.ca/Mobility/Smartphones_and_mobile_internet_devices",
+    "pdp_url": "https://www.bell.ca/Mobility/Products/Samsung-Galaxy-Z-Fold8",
+    "listing_monthly_price": 44.0,
+    "availability_hint": "available",
+    "errors": []
+  },
+  {
+    "partner": "bell",
+    "source_type": "listing",
+    "product_name": "Samsung Galaxy Z Flip8",
+    "brand": "Samsung",
+    "listing_url": "https://www.bell.ca/Mobility/Smartphones_and_mobile_internet_devices",
+    "pdp_url": "https://www.bell.ca/Mobility/Products/Samsung-Galaxy-Z-Flip8",
+    "listing_monthly_price": 24.99,
+    "availability_hint": "available",
+    "errors": []
+  },
+  {
+    "partner": "bell",
+    "source_type": "listing",
+    "product_name": "Samsung Galaxy S26 Ultra",
+    "brand": "Samsung",
+    "listing_url": "https://www.bell.ca/Mobility/Smartphones_and_mobile_internet_devices",
+    "pdp_url": "https://www.bell.ca/Mobility/Products/Samsung-Galaxy-S26-Ultra",
+    "listing_monthly_price": 33.96,
+    "availability_hint": "available",
+    "errors": []
+  },
+  {
+    "partner": "bell",
+    "source_type": "listing",
+    "product_name": "Samsung Galaxy S26+",
+    "brand": "Samsung",
+    "listing_url": "https://www.bell.ca/Mobility/Smartphones_and_mobile_internet_devices",
+    "pdp_url": "https://www.bell.ca/Mobility/Products/Samsung-Galaxy-S26-Plus",
+    "listing_monthly_price": 28.2,
+    "availability_hint": "available",
+    "errors": []
+  }
+]
